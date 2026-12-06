@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluffy Bird - Pixel Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="game">
+
+    <canvas id="canvas"></canvas>
+
+    <!-- HUD -->
+    <div id="hud">
+
+        <div>
+            <span>SKOR</span>
+            <strong id="score">0</strong>
+        </div>
+
+        <div>
+            <span>BEST</span>
+            <strong id="best">0</strong>
+        </div>
+
+    </div>
+
+
+    <!-- START -->
+    <div id="start-screen" class="screen">
+
+        <div class="logo">
+
+            <div class="pixel-bird">
+                <div class="pixel-bird-body"></div>
+                <div class="pixel-bird-eye"></div>
+                <div class="pixel-bird-beak"></div>
+            </div>
+
+            <h1>
+                FLUFFY <span>BIRD</span>
+            </h1>
+
+            <p>
+                Terbang dan hindari semua pipa!
+            </p>
+
+        </div>
+
+
+        <button id="start-btn">
+            MULAI GAME
+        </button>
+
+
+        <p class="hint">
+            SPACE / KLIK / TAP untuk terbang
+        </p>
+
+    </div>
+
+
+    <!-- GAME OVER -->
+    <div id="game-over" class="screen hidden">
+
+        <div class="game-over-card">
+
+            <h2>GAME OVER</h2>
+
+            <p>
+                Perjalananmu berakhir!
+            </p>
+
+            <div class="result">
+
+                <div>
+                    <small>SKOR</small>
+                    <strong id="final-score">0</strong>
+                </div>
+
+                <div>
+                    <small>BEST</small>
+                    <strong id="final-best">0</strong>
+                </div>
+
+            </div>
+
+            <button id="restart-btn">
+                MAIN LAGI
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PAUSE -->
+    <div id="pause-screen" class="screen hidden">
+
+        <div class="pause-card">
+
+            <h2>PAUSED</h2>
+
+            <p>
+                Tekan P untuk melanjutkan
+            </p>
+
+            <button id="resume-btn">
+                LANJUTKAN
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- REWARD -->
+    <div id="reward-popup" class="reward-popup hidden">
+
+        <div id="reward-icon">
+            ★
+        </div>
+
+        <div class="reward-title">
+            REWARD!
+        </div>
+
+        <div id="reward-name">
+            PEMULA
+        </div>
+
+        <div id="reward-score">
+            Skor tercapai!
+        </div>
+
+    </div>
+
+
+    <!-- PAUSE BUTTON -->
+    <button id="pause-btn">
+        Ⅱ
+    </button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
